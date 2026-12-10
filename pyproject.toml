@@ -1,0 +1,16 @@
+[project]
+name = "vigil-audit"
+version = "0.15.2"
+description = "Free-first, scanner-led, LLM-verified security auditing"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+vigil = "vigil.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["vigil"]

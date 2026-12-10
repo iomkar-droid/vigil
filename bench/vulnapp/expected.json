@@ -1,0 +1,64 @@
+{
+  "true_positives": [
+    {
+      "file": "service.py",
+      "marker": "DB_PASSWORD = ",
+      "kind": "hardcoded secret"
+    },
+    {
+      "file": "service.py",
+      "marker": "os.system(\"ping -c 1 \" + host)",
+      "kind": "command injection"
+    },
+    {
+      "file": "service.py",
+      "marker": "conn.execute(f\"SELECT id, name",
+      "kind": "sql injection"
+    },
+    {
+      "file": "service.py",
+      "marker": "pickle.loads(blob)",
+      "kind": "deserialization"
+    },
+    {
+      "file": "service.py",
+      "marker": "open(os.path.join(base_dir, filename))",
+      "kind": "path traversal"
+    },
+    {
+      "file": "service.py",
+      "marker": "hashlib.md5(pw.encode())",
+      "kind": "weak hash"
+    },
+    {
+      "file": "service.py",
+      "marker": "urllib.request.urlopen(url)",
+      "kind": "ssrf"
+    },
+    {
+      "file": "server.js",
+      "marker": ".innerHTML = req.query.name",
+      "kind": "dom xss"
+    },
+    {
+      "file": "server.js",
+      "marker": "exec(\"ping -c 1 \" + req.query.host",
+      "kind": "command injection"
+    },
+    {
+      "file": "route.ts",
+      "marker": "fetch(target!",
+      "kind": "ssrf"
+    },
+    {
+      "file": "route.ts",
+      "marker": "\"Access-Control-Allow-Origin\": \"*\"",
+      "kind": "cors wildcard"
+    },
+    {
+      "file": "route.ts",
+      "marker": "details: error instanceof Error",
+      "kind": "error leak"
+    }
+  ]
+}

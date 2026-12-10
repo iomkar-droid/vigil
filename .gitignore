@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+vigil-out/
+*.egg-info/
+
+# Local environment and generated scan output
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.DS_Store
+*.log
